@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tic-Tac-Toe</string>
+    <string name="first_human">You go first.</string>
+    <string name="turn_human">Your turn.</string>
+    <string name="turn_computer">Android turn.</string>
+    <string name="result_tie">It is a tie.</string>
+    <string name="result_human_wins">You won!</string>
+    <string name="result_computer_wins">Android won!</string>
+    <string name="auto_restart_hint">Starting new game…</string>
+
+    <string name="score_human">You: %1$d</string>
+    <string name="score_ties">Ties: %1$d</string>
+    <string name="score_android">Android: %1$d</string>
+    <string name="game_info_here">Game info here</string>
+    <string name="ties_0">Ties: 0</string>
+    <string name="you_0">You: 0</string>
+    <string name="android_0">Android: 0</string>
+
+    <!-- Menu -->
+    <string name="menu_new_game">New Game</string>
+    <string name="menu_difficulty">Difficulty</string>
+    <string name="menu_quit">Quit</string>
+
+    <!-- Diálogo dificultad -->
+    <string name="difficulty_choose">Choose difficulty</string>
+    <string name="current_difficulty">Difficulty: %1$s</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_harder">Harder</string>
+    <string name="difficulty_expert">Expert</string>
+
+    <!-- Diálogo salir -->
+    <string name="quit_question">Do you really want to quit?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+</resources>
